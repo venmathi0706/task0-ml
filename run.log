@@ -1,0 +1,28 @@
+2026-05-01T16:55:04 | INFO     | ============================================================
+2026-05-01T16:55:04 | INFO     | Job started
+2026-05-01T16:55:04 | INFO     | Args: input=data.csv, config=config.yaml, output=metrics.json, log=run.log
+2026-05-01T16:55:04 | INFO     | Config loaded â€” seed=42, window=5, version=v1
+2026-05-01T16:55:04 | INFO     | Random seed set: 42
+2026-05-01T16:55:04 | INFO     | Dataset loaded â€” 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-05-01T16:55:04 | INFO     | Computing rolling mean on 'close'...
+2026-05-01T16:55:04 | INFO     | Rolling mean computed â€” window=5, NaN rows (excluded from signal): 4
+2026-05-01T16:55:04 | INFO     | Generating binary signal...
+2026-05-01T16:55:04 | INFO     | Signal generated â€” 9996 valid rows, signal=1: 4989, signal=0: 5007
+2026-05-01T16:55:04 | INFO     | Metrics â€” rows_processed=9996, signal_rate=0.4991, latency_ms=42
+2026-05-01T16:55:04 | INFO     | Metrics written to metrics.json
+2026-05-01T16:55:04 | INFO     | Job completed successfully
+2026-05-01T16:55:04 | INFO     | ============================================================
+2026-05-01T22:31:45 | INFO     | ============================================================
+2026-05-01T22:31:45 | INFO     | Job started
+2026-05-01T22:31:45 | INFO     | Args: input=data.csv, config=config.yaml, output=metrics.json, log=run.log
+2026-05-01T22:31:45 | INFO     | Config loaded — seed=42, window=5, version=v1
+2026-05-01T22:31:45 | INFO     | Random seed set: 42
+2026-05-01T22:31:45 | INFO     | Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-05-01T22:31:45 | INFO     | Computing rolling mean on 'close'...
+2026-05-01T22:31:45 | INFO     | Rolling mean computed — window=5, NaN rows (excluded from signal): 4
+2026-05-01T22:31:45 | INFO     | Generating binary signal...
+2026-05-01T22:31:45 | INFO     | Signal generated — 9996 valid rows, signal=1: 4989, signal=0: 5007
+2026-05-01T22:31:45 | INFO     | Metrics — rows_processed=9996, signal_rate=0.4991, latency_ms=51
+2026-05-01T22:31:45 | INFO     | Metrics written to metrics.json
+2026-05-01T22:31:45 | INFO     | Job completed successfully
+2026-05-01T22:31:45 | INFO     | ============================================================
